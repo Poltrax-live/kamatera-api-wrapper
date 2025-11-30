@@ -1,0 +1,9 @@
+/.bundle
+/vendor
+/.byebug_history
+/.DS_Store
+/.idea
+/.vscode
+/log
+/tmp
+/.env

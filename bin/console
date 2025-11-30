@@ -1,0 +1,7 @@
+#!/usr/bin/env ruby
+# Simple console to load gem during development
+require "bundler/setup"
+require "kamatera_api_wrapper"
+
+puts "KamateraApiWrapper loaded. Example:"
+puts "client = KamateraApiWrapper::Client.new(client_id: 'ID', client_secret: 'SECRET')"
